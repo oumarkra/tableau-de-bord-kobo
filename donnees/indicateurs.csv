@@ -1,0 +1,7 @@
+indicateur,court,libelle,cible,sens
+eau,Eau potable,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",75,hausse
+assainissement,Toilette améliorée,"Ménages utilisant une toilette améliorée, non partagée",50,hausse
+hygiene,Lavage des mains,"Ménages avec eau et savon à l'endroit où l'on se lave les mains",45,hausse
+alimentation,Alimentation acceptable,"Ménages au score de consommation alimentaire supérieur à 35",70,hausse
+ecole,Scolarisation,Enfants de 6 à 16 ans qui vont à l'école,80,hausse
+diarrhee,Diarrhée,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,15,baisse
