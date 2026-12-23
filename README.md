@@ -8,7 +8,7 @@ Un questionnaire prêt pour KoboToolbox, un contrôle de la qualité des fiches,
 
 **Les données de démonstration sont fictives.** Aucun chiffre ne décrit la situation réelle de ces régions.
 
-**Pour l'essayer :** téléchargez [`resultats/tableau_de_bord.html`](resultats/tableau_de_bord.html) (bouton « Download raw file »), puis ouvrez-le dans votre navigateur.
+**Pour l'essayer : [ouvrir le tableau de bord en ligne](https://oumarkra.github.io/tableau-de-bord-kobo/)**, sur ordinateur ou sur téléphone. Le même fichier fonctionne aussi sans connexion : `resultats/tableau_de_bord.html`.
 
 ## Le problème
 
