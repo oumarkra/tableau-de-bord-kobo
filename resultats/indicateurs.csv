@@ -1,0 +1,595 @@
+indicateur,libelle,groupe,vague,lieu,valeur,ic_bas,ic_haut,effectif,cible,statut,evolution
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",tous,reference,Ensemble du projet,46.0,42.3,49.8,996,75,non atteinte,
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",tous,reference,Bagoué,50.0,39.9,60.1,100,75,non atteinte,
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",tous,reference,Tchologo,53.0,38.9,66.6,100,75,non atteinte,
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",tous,reference,Poro,49.5,39.7,59.4,99,75,non atteinte,
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",tous,reference,Kabadougou,64.6,52.1,75.5,99,75,non concluant,
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",tous,reference,Hambol,44.0,34.4,54.0,100,75,non atteinte,
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",tous,reference,Bounkani,52.0,42.1,61.7,100,75,non atteinte,
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",tous,reference,Gontougo,43.0,33.2,53.4,100,75,non atteinte,
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",tous,reference,Tonkpi,29.3,17.7,44.5,99,75,non atteinte,
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",tous,reference,Cavally,47.0,36.2,58.1,100,75,non atteinte,
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",tous,reference,Guémon,47.5,36.3,58.9,99,75,non atteinte,
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",tous,suivi_1,Ensemble du projet,57.5,54.1,60.8,989,75,non atteinte,11.5
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",tous,suivi_1,Bagoué,67.0,57.1,75.6,100,75,non concluant,17.0
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",tous,suivi_1,Tchologo,79.6,68.9,87.3,98,75,non concluant,26.6
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",tous,suivi_1,Poro,58.2,47.2,68.4,98,75,non atteinte,8.7
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",tous,suivi_1,Kabadougou,72.7,63.0,80.7,99,75,non concluant,8.1
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",tous,suivi_1,Hambol,59.6,45.4,72.3,99,75,non atteinte,15.6
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",tous,suivi_1,Bounkani,49.5,39.3,59.8,99,75,non atteinte,-2.5
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",tous,suivi_1,Gontougo,53.1,39.6,66.1,98,75,non atteinte,10.1
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",tous,suivi_1,Tonkpi,39.4,29.6,50.2,99,75,non atteinte,10.1
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",tous,suivi_1,Cavally,52.5,42.6,62.3,99,75,non atteinte,5.5
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",tous,suivi_1,Guémon,61.0,51.0,70.2,100,75,non atteinte,13.5
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",tous,suivi_2,Ensemble du projet,68.4,64.5,72.0,974,75,non atteinte,22.4
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",tous,suivi_2,Bagoué,79.8,67.6,88.2,99,75,non concluant,29.8
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",tous,suivi_2,Tchologo,82.8,73.2,89.4,87,75,non concluant,29.8
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",tous,suivi_2,Poro,72.0,62.3,80.0,100,75,non concluant,22.5
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",tous,suivi_2,Kabadougou,81.8,72.8,88.3,99,75,non concluant,17.2
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",tous,suivi_2,Hambol,73.7,60.5,83.7,99,75,non concluant,29.7
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",tous,suivi_2,Bounkani,57.0,45.0,68.3,100,75,non atteinte,5.0
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",tous,suivi_2,Gontougo,63.4,49.4,75.5,93,75,non concluant,20.4
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",tous,suivi_2,Tonkpi,45.5,33.6,57.8,99,75,non atteinte,16.2
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",tous,suivi_2,Cavally,76.8,61.0,87.4,99,75,non concluant,29.8
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",tous,suivi_2,Guémon,68.7,56.5,78.7,99,75,non concluant,21.2
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",femme,reference,Ensemble du projet,53.9,47.6,60.1,291,75,non atteinte,
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",femme,reference,Bagoué,60.7,41.7,76.9,28,75,non concluant,
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",femme,reference,Tchologo,55.6,39.1,70.9,36,75,non atteinte,
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",femme,reference,Poro,65.4,45.4,81.1,26,75,non concluant,
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",femme,reference,Kabadougou,67.7,49.5,81.8,31,75,non concluant,
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",femme,reference,Hambol,52.9,33.8,71.2,34,75,non atteinte,
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",femme,reference,Bounkani,63.0,43.5,79.0,27,75,non concluant,
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",femme,reference,Gontougo,48.1,30.2,66.6,27,75,non atteinte,
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",femme,reference,Tonkpi,48.3,27.5,69.6,29,75,non atteinte,
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",femme,reference,Cavally,40.7,23.4,60.8,27,75,non atteinte,
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",femme,reference,Guémon,46.2,26.0,67.6,26,75,non atteinte,
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",femme,suivi_1,Ensemble du projet,56.8,50.1,63.2,306,75,non atteinte,2.8
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",femme,suivi_1,Bagoué,54.8,37.2,71.3,31,75,non atteinte,-5.9
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",femme,suivi_1,Tchologo,77.8,58.3,89.8,27,75,non concluant,22.2
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",femme,suivi_1,Poro,66.7,38.7,86.4,27,75,non concluant,1.3
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",femme,suivi_1,Kabadougou,75.0,57.1,87.1,32,75,non concluant,7.3
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",femme,suivi_1,Hambol,61.1,40.1,78.6,36,75,non concluant,8.2
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",femme,suivi_1,Bounkani,43.8,23.9,65.8,32,75,non atteinte,-19.2
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",femme,suivi_1,Gontougo,58.3,41.7,73.3,36,75,non atteinte,10.2
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",femme,suivi_1,Tonkpi,35.5,17.2,59.3,31,75,non atteinte,-12.8
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",femme,suivi_1,Cavally,63.0,43.5,79.0,27,75,non concluant,22.2
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",femme,suivi_1,Guémon,51.9,33.1,70.1,27,75,non atteinte,5.7
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",femme,suivi_2,Ensemble du projet,68.0,61.7,73.7,279,75,non atteinte,14.1
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",femme,suivi_2,Bagoué,87.5,66.3,96.1,24,75,non concluant,26.8
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",femme,suivi_2,Tchologo,61.9,38.2,81.0,21,75,non concluant,6.3
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",femme,suivi_2,Poro,70.0,51.4,83.7,30,75,non concluant,4.6
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",femme,suivi_2,Kabadougou,86.2,68.2,94.8,29,75,non concluant,18.5
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",femme,suivi_2,Hambol,63.0,38.6,82.1,27,75,non concluant,10.0
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",femme,suivi_2,Bounkani,63.3,37.7,83.1,30,75,non concluant,0.4
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",femme,suivi_2,Gontougo,58.6,40.1,75.0,29,75,non atteinte,10.5
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",femme,suivi_2,Tonkpi,59.4,40.5,75.9,32,75,non concluant,11.1
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",femme,suivi_2,Cavally,88.5,65.3,96.9,26,75,non concluant,47.7
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",femme,suivi_2,Guémon,61.3,41.8,77.7,31,75,non concluant,15.1
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",homme,reference,Ensemble du projet,42.8,38.8,46.8,705,75,non atteinte,
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",homme,reference,Bagoué,45.8,34.2,58.0,72,75,non atteinte,
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",homme,reference,Tchologo,51.6,35.2,67.6,64,75,non atteinte,
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",homme,reference,Poro,43.8,32.8,55.5,73,75,non atteinte,
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",homme,reference,Kabadougou,63.2,48.7,75.7,68,75,non concluant,
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",homme,reference,Hambol,39.4,28.3,51.7,66,75,non atteinte,
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",homme,reference,Bounkani,47.9,36.6,59.5,73,75,non atteinte,
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",homme,reference,Gontougo,41.1,30.0,53.1,73,75,non atteinte,
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",homme,reference,Tonkpi,21.4,11.3,36.9,70,75,non atteinte,
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",homme,reference,Cavally,49.3,37.2,61.6,73,75,non atteinte,
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",homme,reference,Guémon,47.9,36.5,59.6,73,75,non atteinte,
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",homme,suivi_1,Ensemble du projet,57.8,53.8,61.7,683,75,non atteinte,15.0
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",homme,suivi_1,Bagoué,72.5,60.6,81.8,69,75,non concluant,26.6
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",homme,suivi_1,Tchologo,80.3,64.4,90.2,71,75,non concluant,28.7
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",homme,suivi_1,Poro,54.9,42.9,66.4,71,75,non atteinte,11.1
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",homme,suivi_1,Kabadougou,71.6,59.6,81.2,67,75,non concluant,8.4
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",homme,suivi_1,Hambol,58.7,42.2,73.5,63,75,non atteinte,19.3
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",homme,suivi_1,Bounkani,52.2,40.1,64.1,67,75,non atteinte,4.3
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",homme,suivi_1,Gontougo,50.0,32.2,67.8,62,75,non atteinte,8.9
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",homme,suivi_1,Tonkpi,41.2,30.0,53.3,68,75,non atteinte,19.7
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",homme,suivi_1,Cavally,48.6,37.2,60.2,72,75,non atteinte,-0.7
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",homme,suivi_1,Guémon,64.4,52.7,74.6,73,75,non atteinte,16.4
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",homme,suivi_2,Ensemble du projet,68.6,64.3,72.6,695,75,non atteinte,25.8
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",homme,suivi_2,Bagoué,77.3,65.9,85.8,75,75,non concluant,31.5
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",homme,suivi_2,Tchologo,89.4,79.2,94.9,66,75,atteinte,37.8
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",homme,suivi_2,Poro,72.9,59.8,82.9,70,75,non concluant,29.0
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",homme,suivi_2,Kabadougou,80.0,68.8,87.9,70,75,non concluant,16.8
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",homme,suivi_2,Hambol,77.8,62.0,88.3,72,75,non concluant,38.4
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",homme,suivi_2,Bounkani,54.3,41.4,66.6,70,75,non atteinte,6.3
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",homme,suivi_2,Gontougo,65.6,50.0,78.5,64,75,non concluant,24.5
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",homme,suivi_2,Tonkpi,38.8,27.2,51.8,67,75,non atteinte,17.4
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",homme,suivi_2,Cavally,72.6,54.3,85.5,73,75,non concluant,23.3
+eau,"Ménages buvant une eau de source améliorée, à 30 minutes au plus aller-retour",homme,suivi_2,Guémon,72.1,59.6,81.8,68,75,non concluant,24.1
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",tous,reference,Ensemble du projet,28.7,25.4,32.2,996,50,non atteinte,
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",tous,reference,Bagoué,32.0,21.5,44.7,100,50,non atteinte,
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",tous,reference,Tchologo,34.0,22.4,47.9,100,50,non atteinte,
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",tous,reference,Poro,24.2,16.7,33.8,99,50,non atteinte,
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",tous,reference,Kabadougou,41.4,29.3,54.7,99,50,non concluant,
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",tous,reference,Hambol,25.0,17.4,34.5,100,50,non atteinte,
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",tous,reference,Bounkani,24.0,13.6,38.7,100,50,non atteinte,
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",tous,reference,Gontougo,36.0,25.1,48.6,100,50,non atteinte,
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",tous,reference,Tonkpi,20.2,13.0,30.0,99,50,non atteinte,
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",tous,reference,Cavally,29.0,20.9,38.8,100,50,non atteinte,
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",tous,reference,Guémon,31.3,19.3,46.5,99,50,non atteinte,
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",tous,suivi_1,Ensemble du projet,33.4,30.4,36.5,989,50,non atteinte,4.7
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",tous,suivi_1,Bagoué,33.0,24.4,42.9,100,50,non atteinte,1.0
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",tous,suivi_1,Tchologo,50.0,36.3,63.7,98,50,non concluant,16.0
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",tous,suivi_1,Poro,33.7,23.9,45.1,98,50,non atteinte,9.4
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",tous,suivi_1,Kabadougou,45.5,35.8,55.4,99,50,non concluant,4.0
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",tous,suivi_1,Hambol,21.2,14.2,30.5,99,50,non atteinte,-3.8
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",tous,suivi_1,Bounkani,22.2,14.5,32.6,99,50,non atteinte,-1.8
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",tous,suivi_1,Gontougo,38.8,29.6,48.9,98,50,non atteinte,2.8
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",tous,suivi_1,Tonkpi,26.3,18.5,35.9,99,50,non atteinte,6.1
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",tous,suivi_1,Cavally,30.3,22.0,40.2,99,50,non atteinte,1.3
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",tous,suivi_1,Guémon,38.0,28.5,48.6,100,50,non atteinte,6.7
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",tous,suivi_2,Ensemble du projet,35.4,32.2,38.8,974,50,non atteinte,6.7
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",tous,suivi_2,Bagoué,36.4,27.4,46.4,99,50,non atteinte,4.4
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",tous,suivi_2,Tchologo,52.9,40.8,64.7,87,50,non concluant,18.9
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",tous,suivi_2,Poro,38.0,28.9,48.0,100,50,non atteinte,13.8
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",tous,suivi_2,Kabadougou,47.5,36.9,58.3,99,50,non concluant,6.1
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",tous,suivi_2,Hambol,35.4,26.5,45.4,99,50,non atteinte,10.4
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",tous,suivi_2,Bounkani,24.0,16.6,33.5,100,50,non atteinte,0.0
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",tous,suivi_2,Gontougo,31.2,22.5,41.4,93,50,non atteinte,-4.8
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",tous,suivi_2,Tonkpi,18.2,10.9,28.7,99,50,non atteinte,-2.0
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",tous,suivi_2,Cavally,40.4,26.3,56.2,99,50,non concluant,11.4
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",tous,suivi_2,Guémon,42.4,31.5,54.2,99,50,non concluant,11.1
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",femme,reference,Ensemble du projet,30.9,25.2,37.2,291,50,non atteinte,
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",femme,reference,Bagoué,17.9,7.5,36.7,28,50,non atteinte,
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",femme,reference,Tchologo,38.9,20.9,60.6,36,50,non concluant,
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",femme,reference,Poro,34.6,18.9,54.6,26,50,non concluant,
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",femme,reference,Kabadougou,58.1,29.9,81.8,31,50,non concluant,
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",femme,reference,Hambol,29.4,16.5,46.8,34,50,non atteinte,
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",femme,reference,Bounkani,25.9,11.6,48.3,27,50,non atteinte,
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",femme,reference,Gontougo,29.6,15.4,49.3,27,50,non atteinte,
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",femme,reference,Tonkpi,24.1,10.4,46.5,29,50,non atteinte,
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",femme,reference,Cavally,37.0,21.0,56.5,27,50,non concluant,
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",femme,reference,Guémon,26.9,11.9,50.2,26,50,non concluant,
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",femme,suivi_1,Ensemble du projet,35.0,29.8,40.6,306,50,non atteinte,4.1
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",femme,suivi_1,Bagoué,32.3,18.2,50.5,31,50,non concluant,14.4
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",femme,suivi_1,Tchologo,63.0,36.1,83.7,27,50,non concluant,24.1
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",femme,suivi_1,Poro,29.6,15.4,49.3,27,50,non atteinte,-5.0
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",femme,suivi_1,Kabadougou,56.2,38.8,72.3,32,50,non concluant,-1.8
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",femme,suivi_1,Hambol,16.7,7.3,33.6,36,50,non atteinte,-12.7
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",femme,suivi_1,Bounkani,31.2,15.8,52.4,32,50,non concluant,5.3
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",femme,suivi_1,Gontougo,36.1,22.1,53.0,36,50,non concluant,6.5
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",femme,suivi_1,Tonkpi,38.7,23.3,56.8,31,50,non concluant,14.6
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",femme,suivi_1,Cavally,22.2,8.4,47.1,27,50,non atteinte,-14.8
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",femme,suivi_1,Guémon,37.0,21.0,56.6,27,50,non concluant,10.1
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",femme,suivi_2,Ensemble du projet,32.9,27.0,39.3,279,50,non atteinte,2.0
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",femme,suivi_2,Bagoué,29.2,14.4,50.1,24,50,non concluant,11.3
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",femme,suivi_2,Tchologo,57.1,33.0,78.3,21,50,non concluant,18.3
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",femme,suivi_2,Poro,40.0,24.1,58.3,30,50,non concluant,5.4
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",femme,suivi_2,Kabadougou,65.5,43.3,82.5,29,50,non concluant,7.5
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",femme,suivi_2,Hambol,33.3,18.2,52.9,27,50,non concluant,3.9
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",femme,suivi_2,Bounkani,20.0,9.2,38.2,30,50,non atteinte,-5.9
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",femme,suivi_2,Gontougo,24.1,10.7,45.8,29,50,non atteinte,-5.5
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",femme,suivi_2,Tonkpi,18.8,7.9,38.3,32,50,non atteinte,-5.4
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",femme,suivi_2,Cavally,30.8,16.0,50.8,26,50,non concluant,-6.3
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",femme,suivi_2,Guémon,35.5,18.6,57.0,31,50,non concluant,8.6
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",homme,reference,Ensemble du projet,27.8,24.4,31.5,705,50,non atteinte,
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",homme,reference,Bagoué,37.5,25.7,51.0,72,50,non concluant,
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",homme,reference,Tchologo,31.2,18.8,47.2,64,50,non atteinte,
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",homme,reference,Poro,20.5,12.7,31.5,73,50,non atteinte,
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",homme,reference,Kabadougou,33.8,22.2,47.9,68,50,non atteinte,
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",homme,reference,Hambol,22.7,14.1,34.5,66,50,non atteinte,
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",homme,reference,Bounkani,23.3,12.9,38.4,73,50,non atteinte,
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",homme,reference,Gontougo,38.4,27.0,51.2,73,50,non concluant,
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",homme,reference,Tonkpi,18.6,11.0,29.6,70,50,non atteinte,
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",homme,reference,Cavally,26.0,17.2,37.4,73,50,non atteinte,
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",homme,reference,Guémon,32.9,21.9,46.1,73,50,non atteinte,
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",homme,suivi_1,Ensemble du projet,32.7,28.7,37.0,683,50,non atteinte,4.9
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",homme,suivi_1,Bagoué,33.3,23.1,45.4,69,50,non atteinte,-4.2
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",homme,suivi_1,Tchologo,45.1,30.1,61.0,71,50,non concluant,13.8
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",homme,suivi_1,Poro,35.2,22.3,50.8,71,50,non concluant,14.7
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",homme,suivi_1,Kabadougou,40.3,29.1,52.6,67,50,non concluant,6.5
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",homme,suivi_1,Hambol,23.8,14.4,36.7,63,50,non atteinte,1.1
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",homme,suivi_1,Bounkani,17.9,10.4,29.1,67,50,non atteinte,-5.4
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",homme,suivi_1,Gontougo,40.3,28.8,53.1,62,50,non concluant,2.0
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",homme,suivi_1,Tonkpi,20.6,10.8,35.8,68,50,non atteinte,2.0
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",homme,suivi_1,Cavally,33.3,23.3,45.1,72,50,non atteinte,7.3
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",homme,suivi_1,Guémon,38.4,27.4,50.7,73,50,non concluant,5.5
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",homme,suivi_2,Ensemble du projet,36.5,32.8,40.3,695,50,non atteinte,8.6
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",homme,suivi_2,Bagoué,38.7,28.2,50.2,75,50,non concluant,1.2
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",homme,suivi_2,Tchologo,51.5,37.2,65.6,66,50,non concluant,20.3
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",homme,suivi_2,Poro,37.1,26.6,49.1,70,50,non atteinte,16.6
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",homme,suivi_2,Kabadougou,40.0,29.1,52.0,70,50,non concluant,6.2
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",homme,suivi_2,Hambol,36.1,25.8,47.9,72,50,non atteinte,13.4
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",homme,suivi_2,Bounkani,25.7,16.2,38.3,70,50,non atteinte,2.4
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",homme,suivi_2,Gontougo,34.4,23.7,46.9,64,50,non atteinte,-4.0
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",homme,suivi_2,Tonkpi,17.9,10.0,30.0,67,50,non atteinte,-0.7
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",homme,suivi_2,Cavally,43.8,28.6,60.3,73,50,non concluant,17.8
+assainissement,"Ménages utilisant une toilette améliorée, non partagée",homme,suivi_2,Guémon,45.6,34.1,57.6,68,50,non concluant,12.7
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,tous,reference,Ensemble du projet,27.1,24.3,30.1,996,45,non atteinte,
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,tous,reference,Bagoué,35.0,25.5,45.9,100,45,non concluant,
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,tous,reference,Tchologo,32.0,23.5,41.9,100,45,non atteinte,
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,tous,reference,Poro,28.3,19.5,39.2,99,45,non atteinte,
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,tous,reference,Kabadougou,38.4,29.2,48.4,99,45,non concluant,
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,tous,reference,Hambol,24.0,15.5,35.2,100,45,non atteinte,
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,tous,reference,Bounkani,23.0,15.7,32.4,100,45,non atteinte,
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,tous,reference,Gontougo,24.0,16.6,33.5,100,45,non atteinte,
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,tous,reference,Tonkpi,22.2,15.0,31.6,99,45,non atteinte,
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,tous,reference,Cavally,25.0,16.4,36.2,100,45,non atteinte,
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,tous,reference,Guémon,26.3,18.5,35.9,99,45,non atteinte,
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,tous,suivi_1,Ensemble du projet,31.6,28.1,35.3,989,45,non atteinte,4.4
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,tous,suivi_1,Bagoué,44.0,31.1,57.7,100,45,non concluant,9.0
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,tous,suivi_1,Tchologo,36.7,26.4,48.4,98,45,non concluant,4.7
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,tous,suivi_1,Poro,34.7,24.6,46.4,98,45,non concluant,6.4
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,tous,suivi_1,Kabadougou,43.4,33.9,53.5,99,45,non concluant,5.1
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,tous,suivi_1,Hambol,24.2,15.8,35.4,99,45,non atteinte,0.2
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,tous,suivi_1,Bounkani,21.2,13.4,32.0,99,45,non atteinte,-1.8
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,tous,suivi_1,Gontougo,25.5,17.8,35.2,98,45,non atteinte,1.5
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,tous,suivi_1,Tonkpi,22.2,15.0,31.6,99,45,non atteinte,0.0
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,tous,suivi_1,Cavally,32.3,23.8,42.3,99,45,non atteinte,7.3
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,tous,suivi_1,Guémon,36.0,22.6,52.1,100,45,non concluant,9.7
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,tous,suivi_2,Ensemble du projet,39.5,36.0,43.1,974,45,non atteinte,12.4
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,tous,suivi_2,Bagoué,51.5,41.6,61.3,99,45,non concluant,16.5
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,tous,suivi_2,Tchologo,51.7,40.2,63.1,87,45,non concluant,19.7
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,tous,suivi_2,Poro,41.0,31.1,51.7,100,45,non concluant,12.7
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,tous,suivi_2,Kabadougou,49.5,39.7,59.4,99,45,non concluant,11.1
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,tous,suivi_2,Hambol,34.3,23.9,46.6,99,45,non concluant,10.3
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,tous,suivi_2,Bounkani,33.0,23.3,44.4,100,45,non atteinte,10.0
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,tous,suivi_2,Gontougo,37.6,25.5,51.5,93,45,non concluant,13.6
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,tous,suivi_2,Tonkpi,23.2,13.8,36.5,99,45,non atteinte,1.0
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,tous,suivi_2,Cavally,54.5,44.6,64.2,99,45,non concluant,29.5
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,tous,suivi_2,Guémon,33.3,24.7,43.3,99,45,non atteinte,7.1
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,femme,reference,Ensemble du projet,32.8,27.6,38.5,291,45,non atteinte,
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,femme,reference,Bagoué,28.6,14.8,47.9,28,45,non concluant,
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,femme,reference,Tchologo,41.7,26.7,58.3,36,45,non concluant,
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,femme,reference,Poro,42.3,25.0,61.7,26,45,non concluant,
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,femme,reference,Kabadougou,32.3,17.6,51.5,31,45,non concluant,
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,femme,reference,Hambol,41.2,23.0,62.1,34,45,non concluant,
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,femme,reference,Bounkani,18.5,7.8,37.8,27,45,non atteinte,
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,femme,reference,Gontougo,25.9,12.8,45.6,27,45,non concluant,
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,femme,reference,Tonkpi,24.1,11.8,43.0,29,45,non atteinte,
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,femme,reference,Cavally,29.6,15.1,50.0,27,45,non concluant,
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,femme,reference,Guémon,38.5,21.9,58.2,26,45,non concluant,
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,femme,suivi_1,Ensemble du projet,35.2,30.0,40.8,306,45,non atteinte,2.4
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,femme,suivi_1,Bagoué,54.8,33.0,75.0,31,45,non concluant,26.3
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,femme,suivi_1,Tchologo,37.0,18.5,60.5,27,45,non concluant,-4.6
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,femme,suivi_1,Poro,44.4,27.0,63.3,27,45,non concluant,2.1
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,femme,suivi_1,Kabadougou,56.2,38.8,72.3,32,45,non concluant,24.0
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,femme,suivi_1,Hambol,19.4,9.5,35.8,36,45,non atteinte,-21.7
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,femme,suivi_1,Bounkani,15.6,5.7,36.0,32,45,non atteinte,-2.9
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,femme,suivi_1,Gontougo,27.8,15.5,44.6,36,45,non atteinte,1.9
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,femme,suivi_1,Tonkpi,25.8,13.3,44.2,31,45,non atteinte,1.7
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,femme,suivi_1,Cavally,37.0,21.0,56.5,27,45,non concluant,7.4
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,femme,suivi_1,Guémon,40.7,24.0,60.0,27,45,non concluant,2.3
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,femme,suivi_2,Ensemble du projet,38.5,32.1,45.3,279,45,non concluant,5.6
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,femme,suivi_2,Bagoué,66.7,45.2,82.9,24,45,atteinte,38.1
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,femme,suivi_2,Tchologo,52.4,31.6,72.4,21,45,non concluant,10.7
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,femme,suivi_2,Poro,40.0,22.4,60.6,30,45,non concluant,-2.3
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,femme,suivi_2,Kabadougou,41.4,25.0,59.9,29,45,non concluant,9.1
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,femme,suivi_2,Hambol,29.6,15.4,49.3,27,45,non concluant,-11.5
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,femme,suivi_2,Bounkani,26.7,13.8,45.2,30,45,non concluant,8.1
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,femme,suivi_2,Gontougo,44.8,25.9,65.4,29,45,non concluant,18.9
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,femme,suivi_2,Tonkpi,15.6,6.6,32.8,32,45,non atteinte,-8.5
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,femme,suivi_2,Cavally,53.8,23.9,81.3,26,45,non concluant,24.2
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,femme,suivi_2,Guémon,35.5,20.2,54.5,31,45,non concluant,-3.0
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,homme,reference,Ensemble du projet,24.8,21.6,28.4,705,45,non atteinte,
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,homme,reference,Bagoué,37.5,25.9,50.8,72,45,non concluant,
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,homme,reference,Tchologo,26.6,17.1,38.8,64,45,non atteinte,
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,homme,reference,Poro,23.3,14.0,36.1,73,45,non atteinte,
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,homme,reference,Kabadougou,41.2,30.0,53.3,68,45,non concluant,
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,homme,reference,Hambol,15.2,8.3,26.1,66,45,non atteinte,
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,homme,reference,Bounkani,24.7,16.0,36.0,73,45,non atteinte,
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,homme,reference,Gontougo,23.3,14.9,34.5,73,45,non atteinte,
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,homme,reference,Tonkpi,21.4,13.3,32.7,70,45,non atteinte,
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,homme,reference,Cavally,23.3,12.9,38.4,73,45,non atteinte,
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,homme,reference,Guémon,21.9,13.3,33.9,73,45,non atteinte,
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,homme,suivi_1,Ensemble du projet,30.0,25.6,34.8,683,45,non atteinte,5.1
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,homme,suivi_1,Bagoué,39.1,21.1,60.7,69,45,non concluant,1.6
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,homme,suivi_1,Tchologo,36.6,25.8,48.9,71,45,non concluant,10.1
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,homme,suivi_1,Poro,31.0,18.9,46.3,71,45,non concluant,7.7
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,homme,suivi_1,Kabadougou,37.3,26.5,49.6,67,45,non concluant,-3.9
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,homme,suivi_1,Hambol,27.0,16.4,41.1,63,45,non atteinte,11.8
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,homme,suivi_1,Bounkani,23.9,14.6,36.5,67,45,non atteinte,-0.8
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,homme,suivi_1,Gontougo,24.2,14.6,37.4,62,45,non atteinte,0.9
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,homme,suivi_1,Tonkpi,20.6,12.5,32.0,68,45,non atteinte,-0.8
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,homme,suivi_1,Cavally,30.6,20.9,42.2,72,45,non atteinte,7.3
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,homme,suivi_1,Guémon,34.2,19.2,53.3,73,45,non concluant,12.3
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,homme,suivi_2,Ensemble du projet,40.0,36.3,43.7,695,45,non atteinte,15.1
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,homme,suivi_2,Bagoué,46.7,35.6,58.1,75,45,non concluant,9.2
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,homme,suivi_2,Tchologo,51.5,37.0,65.7,66,45,non concluant,25.0
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,homme,suivi_2,Poro,41.4,30.4,53.4,70,45,non concluant,18.1
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,homme,suivi_2,Kabadougou,52.9,41.1,64.3,70,45,non concluant,11.7
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,homme,suivi_2,Hambol,36.1,23.1,51.5,72,45,non concluant,21.0
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,homme,suivi_2,Bounkani,35.7,25.3,47.7,70,45,non concluant,11.1
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,homme,suivi_2,Gontougo,34.4,23.4,47.3,64,45,non concluant,11.1
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,homme,suivi_2,Tonkpi,26.9,15.2,42.9,67,45,non atteinte,5.4
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,homme,suivi_2,Cavally,54.8,43.2,65.9,73,45,non concluant,31.5
+hygiene,Ménages avec eau et savon à l'endroit où l'on se lave les mains,homme,suivi_2,Guémon,32.4,22.2,44.5,68,45,non atteinte,10.4
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,tous,reference,Ensemble du projet,59.4,55.6,63.1,996,70,non atteinte,
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,tous,reference,Bagoué,67.0,56.5,76.0,100,70,non concluant,
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,tous,reference,Tchologo,73.0,63.3,80.9,100,70,non concluant,
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,tous,reference,Poro,57.6,43.8,70.2,99,70,non concluant,
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,tous,reference,Kabadougou,59.6,45.5,72.2,99,70,non concluant,
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,tous,reference,Hambol,57.0,47.0,66.4,100,70,non atteinte,
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,tous,reference,Bounkani,55.0,45.0,64.6,100,70,non atteinte,
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,tous,reference,Gontougo,62.0,49.7,72.9,100,70,non concluant,
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,tous,reference,Tonkpi,46.5,35.4,57.9,99,70,non atteinte,
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,tous,reference,Cavally,64.0,50.7,75.5,100,70,non concluant,
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,tous,reference,Guémon,60.6,49.9,70.3,99,70,non concluant,
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,tous,suivi_1,Ensemble du projet,68.9,65.3,72.3,989,70,non concluant,9.5
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,tous,suivi_1,Bagoué,81.0,69.0,89.1,100,70,non concluant,14.0
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,tous,suivi_1,Tchologo,76.5,67.0,84.0,98,70,non concluant,3.5
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,tous,suivi_1,Poro,70.4,60.5,78.7,98,70,non concluant,12.8
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,tous,suivi_1,Kabadougou,71.7,58.8,81.8,99,70,non concluant,12.1
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,tous,suivi_1,Hambol,58.6,48.5,68.0,99,70,non atteinte,1.6
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,tous,suivi_1,Bounkani,66.7,54.3,77.1,99,70,non concluant,11.7
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,tous,suivi_1,Gontougo,69.4,57.2,79.4,98,70,non concluant,7.4
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,tous,suivi_1,Tonkpi,58.6,44.9,71.0,99,70,non concluant,12.1
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,tous,suivi_1,Cavally,74.7,59.9,85.4,99,70,non concluant,10.7
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,tous,suivi_1,Guémon,67.0,57.1,75.6,100,70,non concluant,6.4
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,tous,suivi_2,Ensemble du projet,75.2,71.8,78.2,974,70,atteinte,15.7
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,tous,suivi_2,Bagoué,76.8,66.8,84.4,99,70,non concluant,9.8
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,tous,suivi_2,Tchologo,86.2,76.2,92.4,87,70,atteinte,13.2
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,tous,suivi_2,Poro,74.0,64.4,81.7,100,70,non concluant,16.4
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,tous,suivi_2,Kabadougou,82.8,66.9,92.0,99,70,non concluant,23.2
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,tous,suivi_2,Hambol,74.7,64.3,83.0,99,70,non concluant,17.7
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,tous,suivi_2,Bounkani,64.0,52.7,73.9,100,70,non concluant,9.0
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,tous,suivi_2,Gontougo,75.3,63.4,84.2,93,70,non concluant,13.3
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,tous,suivi_2,Tonkpi,66.7,56.0,75.9,99,70,non concluant,20.2
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,tous,suivi_2,Cavally,76.8,59.6,88.1,99,70,non concluant,12.8
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,tous,suivi_2,Guémon,79.8,70.6,86.7,99,70,atteinte,19.2
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,femme,reference,Ensemble du projet,44.6,38.8,50.5,291,70,non atteinte,
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,femme,reference,Bagoué,57.1,34.5,77.2,28,70,non concluant,
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,femme,reference,Tchologo,63.9,45.9,78.7,36,70,non concluant,
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,femme,reference,Poro,30.8,16.0,50.8,26,70,non atteinte,
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,femme,reference,Kabadougou,38.7,23.3,56.8,31,70,non atteinte,
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,femme,reference,Hambol,50.0,31.0,69.0,34,70,non atteinte,
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,femme,reference,Bounkani,37.0,21.0,56.5,27,70,non atteinte,
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,femme,reference,Gontougo,44.4,23.5,67.5,27,70,non atteinte,
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,femme,reference,Tonkpi,37.9,22.2,56.7,29,70,non atteinte,
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,femme,reference,Cavally,51.9,33.4,69.8,27,70,non atteinte,
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,femme,reference,Guémon,38.5,20.5,60.2,26,70,non atteinte,
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,femme,suivi_1,Ensemble du projet,64.3,58.0,70.1,306,70,non concluant,19.7
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,femme,suivi_1,Bagoué,90.3,72.5,97.1,31,70,atteinte,33.2
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,femme,suivi_1,Tchologo,66.7,44.1,83.5,27,70,non concluant,2.8
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,femme,suivi_1,Poro,66.7,43.4,83.9,27,70,non concluant,35.9
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,femme,suivi_1,Kabadougou,65.6,47.7,80.0,32,70,non concluant,26.9
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,femme,suivi_1,Hambol,55.6,35.9,73.6,36,70,non concluant,5.6
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,femme,suivi_1,Bounkani,65.6,43.9,82.3,32,70,non concluant,28.6
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,femme,suivi_1,Gontougo,66.7,47.8,81.4,36,70,non concluant,22.2
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,femme,suivi_1,Tonkpi,45.2,28.7,62.8,31,70,non atteinte,7.2
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,femme,suivi_1,Cavally,74.1,44.3,91.1,27,70,non concluant,22.2
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,femme,suivi_1,Guémon,59.3,40.0,76.0,27,70,non concluant,20.8
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,femme,suivi_2,Ensemble du projet,72.7,67.1,77.7,279,70,non concluant,28.1
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,femme,suivi_2,Bagoué,83.3,58.9,94.6,24,70,non concluant,26.2
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,femme,suivi_2,Tchologo,81.0,58.3,92.8,21,70,non concluant,17.1
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,femme,suivi_2,Poro,56.7,38.6,73.1,30,70,non concluant,25.9
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,femme,suivi_2,Kabadougou,86.2,64.5,95.6,29,70,non concluant,47.5
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,femme,suivi_2,Hambol,70.4,50.7,84.6,27,70,non concluant,20.4
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,femme,suivi_2,Bounkani,63.3,40.2,81.6,30,70,non concluant,26.3
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,femme,suivi_2,Gontougo,72.4,46.5,88.8,29,70,non concluant,28.0
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,femme,suivi_2,Tonkpi,65.6,47.7,80.0,32,70,non concluant,27.7
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,femme,suivi_2,Cavally,76.9,53.6,90.6,26,70,non concluant,25.1
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,femme,suivi_2,Guémon,87.1,70.0,95.1,31,70,non concluant,48.6
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,homme,reference,Ensemble du projet,65.4,61.1,69.4,705,70,non atteinte,
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,homme,reference,Bagoué,70.8,57.9,81.1,72,70,non concluant,
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,homme,reference,Tchologo,78.1,66.2,86.7,64,70,non concluant,
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,homme,reference,Poro,67.1,53.1,78.6,73,70,non concluant,
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,homme,reference,Kabadougou,69.1,56.3,79.5,68,70,non concluant,
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,homme,reference,Hambol,60.6,47.0,72.7,66,70,non concluant,
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,homme,reference,Bounkani,61.6,49.9,72.2,73,70,non concluant,
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,homme,reference,Gontougo,68.5,55.5,79.1,73,70,non concluant,
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,homme,reference,Tonkpi,50.0,36.5,63.5,70,70,non atteinte,
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,homme,reference,Cavally,68.5,56.1,78.7,73,70,non concluant,
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,homme,reference,Guémon,68.5,56.7,78.3,73,70,non concluant,
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,homme,suivi_1,Ensemble du projet,70.9,66.4,75.0,683,70,non concluant,5.5
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,homme,suivi_1,Bagoué,76.8,63.3,86.4,69,70,non concluant,6.0
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,homme,suivi_1,Tchologo,80.3,69.2,88.0,71,70,non concluant,2.2
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,homme,suivi_1,Poro,71.8,59.5,81.6,71,70,non concluant,4.7
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,homme,suivi_1,Kabadougou,74.6,55.7,87.3,67,70,non concluant,5.5
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,homme,suivi_1,Hambol,60.3,44.6,74.2,63,70,non concluant,-0.3
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,homme,suivi_1,Bounkani,67.2,54.5,77.8,67,70,non concluant,5.5
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,homme,suivi_1,Gontougo,71.0,57.0,81.9,62,70,non concluant,2.5
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,homme,suivi_1,Tonkpi,64.7,45.8,79.9,68,70,non concluant,14.7
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,homme,suivi_1,Cavally,75.0,61.6,84.9,72,70,non concluant,6.5
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,homme,suivi_1,Guémon,69.9,57.2,80.1,73,70,non concluant,1.4
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,homme,suivi_2,Ensemble du projet,76.1,72.5,79.5,695,70,atteinte,10.7
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,homme,suivi_2,Bagoué,74.7,63.5,83.3,75,70,non concluant,3.8
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,homme,suivi_2,Tchologo,87.9,74.3,94.8,66,70,atteinte,9.8
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,homme,suivi_2,Poro,81.4,70.4,89.0,70,70,atteinte,14.3
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,homme,suivi_2,Kabadougou,81.4,62.7,92.0,70,70,non concluant,12.3
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,homme,suivi_2,Hambol,76.4,61.4,86.8,72,70,non concluant,15.8
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,homme,suivi_2,Bounkani,64.3,52.3,74.7,70,70,non concluant,2.6
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,homme,suivi_2,Gontougo,76.6,64.5,85.4,64,70,non concluant,8.1
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,homme,suivi_2,Tonkpi,67.2,55.0,77.4,67,70,non concluant,17.2
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,homme,suivi_2,Cavally,76.7,59.1,88.3,73,70,non concluant,8.2
+alimentation,Ménages au score de consommation alimentaire supérieur à 35,homme,suivi_2,Guémon,76.5,62.4,86.4,68,70,non concluant,8.0
+ecole,Enfants de 6 à 16 ans qui vont à l'école,tous,reference,Ensemble du projet,59.2,56.1,62.2,1839,80,non atteinte,
+ecole,Enfants de 6 à 16 ans qui vont à l'école,tous,reference,Bagoué,66.3,59.0,73.0,202,80,non atteinte,
+ecole,Enfants de 6 à 16 ans qui vont à l'école,tous,reference,Tchologo,81.8,73.9,87.7,203,80,non concluant,
+ecole,Enfants de 6 à 16 ans qui vont à l'école,tous,reference,Poro,55.5,47.5,63.2,173,80,non atteinte,
+ecole,Enfants de 6 à 16 ans qui vont à l'école,tous,reference,Kabadougou,70.5,61.2,78.4,156,80,non atteinte,
+ecole,Enfants de 6 à 16 ans qui vont à l'école,tous,reference,Hambol,58.9,49.9,67.4,190,80,non atteinte,
+ecole,Enfants de 6 à 16 ans qui vont à l'école,tous,reference,Bounkani,51.5,44.5,58.5,198,80,non atteinte,
+ecole,Enfants de 6 à 16 ans qui vont à l'école,tous,reference,Gontougo,52.8,38.9,66.4,176,80,non atteinte,
+ecole,Enfants de 6 à 16 ans qui vont à l'école,tous,reference,Tonkpi,43.9,33.9,54.4,171,80,non atteinte,
+ecole,Enfants de 6 à 16 ans qui vont à l'école,tous,reference,Cavally,70.3,62.6,77.1,182,80,non atteinte,
+ecole,Enfants de 6 à 16 ans qui vont à l'école,tous,reference,Guémon,55.9,47.4,64.0,188,80,non atteinte,
+ecole,Enfants de 6 à 16 ans qui vont à l'école,tous,suivi_1,Ensemble du projet,64.6,62.0,67.1,1899,80,non atteinte,5.4
+ecole,Enfants de 6 à 16 ans qui vont à l'école,tous,suivi_1,Bagoué,72.8,63.5,80.4,180,80,non concluant,6.4
+ecole,Enfants de 6 à 16 ans qui vont à l'école,tous,suivi_1,Tchologo,81.9,74.1,87.7,182,80,non concluant,0.1
+ecole,Enfants de 6 à 16 ans qui vont à l'école,tous,suivi_1,Poro,70.8,63.9,76.9,192,80,non atteinte,15.3
+ecole,Enfants de 6 à 16 ans qui vont à l'école,tous,suivi_1,Kabadougou,79.7,72.6,85.4,207,80,non concluant,9.2
+ecole,Enfants de 6 à 16 ans qui vont à l'école,tous,suivi_1,Hambol,61.3,53.6,68.6,194,80,non atteinte,2.4
+ecole,Enfants de 6 à 16 ans qui vont à l'école,tous,suivi_1,Bounkani,61.3,48.9,72.3,191,80,non atteinte,9.7
+ecole,Enfants de 6 à 16 ans qui vont à l'école,tous,suivi_1,Gontougo,64.1,53.5,73.5,170,80,non atteinte,11.3
+ecole,Enfants de 6 à 16 ans qui vont à l'école,tous,suivi_1,Tonkpi,46.7,38.1,55.4,195,80,non atteinte,2.8
+ecole,Enfants de 6 à 16 ans qui vont à l'école,tous,suivi_1,Cavally,67.5,59.9,74.2,169,80,non atteinte,-2.9
+ecole,Enfants de 6 à 16 ans qui vont à l'école,tous,suivi_1,Guémon,59.4,52.0,66.4,219,80,non atteinte,3.5
+ecole,Enfants de 6 à 16 ans qui vont à l'école,tous,suivi_2,Ensemble du projet,68.9,66.0,71.5,1892,80,non atteinte,9.7
+ecole,Enfants de 6 à 16 ans qui vont à l'école,tous,suivi_2,Bagoué,80.9,74.7,85.9,194,80,non concluant,14.6
+ecole,Enfants de 6 à 16 ans qui vont à l'école,tous,suivi_2,Tchologo,91.3,85.2,95.0,138,80,atteinte,9.5
+ecole,Enfants de 6 à 16 ans qui vont à l'école,tous,suivi_2,Poro,63.3,56.3,69.8,210,80,non atteinte,7.8
+ecole,Enfants de 6 à 16 ans qui vont à l'école,tous,suivi_2,Kabadougou,75.3,65.8,82.8,186,80,non concluant,4.8
+ecole,Enfants de 6 à 16 ans qui vont à l'école,tous,suivi_2,Hambol,72.2,63.3,79.6,194,80,non atteinte,13.2
+ecole,Enfants de 6 à 16 ans qui vont à l'école,tous,suivi_2,Bounkani,64.9,54.6,73.9,202,80,non atteinte,13.3
+ecole,Enfants de 6 à 16 ans qui vont à l'école,tous,suivi_2,Gontougo,66.7,54.5,76.9,189,80,non atteinte,13.8
+ecole,Enfants de 6 à 16 ans qui vont à l'école,tous,suivi_2,Tonkpi,47.9,40.8,55.1,190,80,non atteinte,4.0
+ecole,Enfants de 6 à 16 ans qui vont à l'école,tous,suivi_2,Cavally,78.3,70.4,84.5,198,80,non concluant,8.0
+ecole,Enfants de 6 à 16 ans qui vont à l'école,tous,suivi_2,Guémon,71.7,61.6,80.1,191,80,non concluant,15.9
+ecole,Enfants de 6 à 16 ans qui vont à l'école,femme,reference,Ensemble du projet,60.4,54.7,65.8,506,80,non atteinte,
+ecole,Enfants de 6 à 16 ans qui vont à l'école,femme,reference,Bagoué,71.7,54.6,84.2,53,80,non concluant,
+ecole,Enfants de 6 à 16 ans qui vont à l'école,femme,reference,Tchologo,77.0,63.5,86.6,74,80,non concluant,
+ecole,Enfants de 6 à 16 ans qui vont à l'école,femme,reference,Poro,45.0,30.3,60.6,40,80,non atteinte,
+ecole,Enfants de 6 à 16 ans qui vont à l'école,femme,reference,Kabadougou,71.7,58.0,82.3,53,80,non concluant,
+ecole,Enfants de 6 à 16 ans qui vont à l'école,femme,reference,Hambol,60.0,47.6,71.3,65,80,non atteinte,
+ecole,Enfants de 6 à 16 ans qui vont à l'école,femme,reference,Bounkani,50.0,36.3,63.7,50,80,non atteinte,
+ecole,Enfants de 6 à 16 ans qui vont à l'école,femme,reference,Gontougo,48.9,32.6,65.5,47,80,non atteinte,
+ecole,Enfants de 6 à 16 ans qui vont à l'école,femme,reference,Tonkpi,46.8,31.0,63.3,47,80,non atteinte,
+ecole,Enfants de 6 à 16 ans qui vont à l'école,femme,reference,Cavally,73.7,56.7,85.7,38,80,non concluant,
+ecole,Enfants de 6 à 16 ans qui vont à l'école,femme,reference,Guémon,69.2,40.5,88.1,39,80,non concluant,
+ecole,Enfants de 6 à 16 ans qui vont à l'école,femme,suivi_1,Ensemble du projet,62.5,58.2,66.6,594,80,non atteinte,2.2
+ecole,Enfants de 6 à 16 ans qui vont à l'école,femme,suivi_1,Bagoué,75.4,63.4,84.4,69,80,non concluant,3.7
+ecole,Enfants de 6 à 16 ans qui vont à l'école,femme,suivi_1,Tchologo,76.0,62.1,85.9,50,80,non concluant,-1.0
+ecole,Enfants de 6 à 16 ans qui vont à l'école,femme,suivi_1,Poro,69.4,55.0,80.8,49,80,non concluant,24.4
+ecole,Enfants de 6 à 16 ans qui vont à l'école,femme,suivi_1,Kabadougou,80.3,68.3,88.6,61,80,non concluant,8.6
+ecole,Enfants de 6 à 16 ans qui vont à l'école,femme,suivi_1,Hambol,55.2,42.8,67.0,67,80,non atteinte,-4.8
+ecole,Enfants de 6 à 16 ans qui vont à l'école,femme,suivi_1,Bounkani,55.1,39.4,69.8,69,80,non atteinte,5.1
+ecole,Enfants de 6 à 16 ans qui vont à l'école,femme,suivi_1,Gontougo,63.6,49.0,76.2,55,80,non atteinte,14.7
+ecole,Enfants de 6 à 16 ans qui vont à l'école,femme,suivi_1,Tonkpi,54.4,41.0,67.1,57,80,non atteinte,7.6
+ecole,Enfants de 6 à 16 ans qui vont à l'école,femme,suivi_1,Cavally,60.7,47.3,72.7,56,80,non atteinte,-13.0
+ecole,Enfants de 6 à 16 ans qui vont à l'école,femme,suivi_1,Guémon,49.2,36.8,61.7,61,80,non atteinte,-20.1
+ecole,Enfants de 6 à 16 ans qui vont à l'école,femme,suivi_2,Ensemble du projet,65.6,60.5,70.3,537,80,non atteinte,5.2
+ecole,Enfants de 6 à 16 ans qui vont à l'école,femme,suivi_2,Bagoué,75.0,55.7,87.8,36,80,non concluant,3.3
+ecole,Enfants de 6 à 16 ans qui vont à l'école,femme,suivi_2,Tchologo,97.0,78.2,99.7,33,80,non concluant,19.9
+ecole,Enfants de 6 à 16 ans qui vont à l'école,femme,suivi_2,Poro,60.0,44.5,73.7,70,80,non atteinte,15.0
+ecole,Enfants de 6 à 16 ans qui vont à l'école,femme,suivi_2,Kabadougou,77.3,61.5,87.8,44,80,non concluant,5.6
+ecole,Enfants de 6 à 16 ans qui vont à l'école,femme,suivi_2,Hambol,72.2,51.4,86.5,54,80,non concluant,12.2
+ecole,Enfants de 6 à 16 ans qui vont à l'école,femme,suivi_2,Bounkani,65.1,52.4,75.9,63,80,non atteinte,15.1
+ecole,Enfants de 6 à 16 ans qui vont à l'école,femme,suivi_2,Gontougo,72.4,51.0,86.9,58,80,non concluant,23.5
+ecole,Enfants de 6 à 16 ans qui vont à l'école,femme,suivi_2,Tonkpi,40.6,29.2,53.1,64,80,non atteinte,-6.2
+ecole,Enfants de 6 à 16 ans qui vont à l'école,femme,suivi_2,Cavally,79.2,61.6,90.1,53,80,non concluant,5.6
+ecole,Enfants de 6 à 16 ans qui vont à l'école,femme,suivi_2,Guémon,66.1,53.4,76.9,62,80,non atteinte,-3.1
+ecole,Enfants de 6 à 16 ans qui vont à l'école,homme,reference,Ensemble du projet,58.7,55.3,62.0,1333,80,non atteinte,
+ecole,Enfants de 6 à 16 ans qui vont à l'école,homme,reference,Bagoué,64.4,56.3,71.8,149,80,non atteinte,
+ecole,Enfants de 6 à 16 ans qui vont à l'école,homme,reference,Tchologo,84.5,77.1,89.8,129,80,non concluant,
+ecole,Enfants de 6 à 16 ans qui vont à l'école,homme,reference,Poro,58.6,49.7,67.0,133,80,non atteinte,
+ecole,Enfants de 6 à 16 ans qui vont à l'école,homme,reference,Kabadougou,69.9,60.1,78.2,103,80,non atteinte,
+ecole,Enfants de 6 à 16 ans qui vont à l'école,homme,reference,Hambol,58.4,44.0,71.5,125,80,non atteinte,
+ecole,Enfants de 6 à 16 ans qui vont à l'école,homme,reference,Bounkani,52.0,43.9,60.1,148,80,non atteinte,
+ecole,Enfants de 6 à 16 ans qui vont à l'école,homme,reference,Gontougo,54.3,37.4,70.2,129,80,non atteinte,
+ecole,Enfants de 6 à 16 ans qui vont à l'école,homme,reference,Tonkpi,42.7,31.2,55.2,124,80,non atteinte,
+ecole,Enfants de 6 à 16 ans qui vont à l'école,homme,reference,Cavally,69.4,58.9,78.3,144,80,non atteinte,
+ecole,Enfants de 6 à 16 ans qui vont à l'école,homme,reference,Guémon,52.3,44.2,60.3,149,80,non atteinte,
+ecole,Enfants de 6 à 16 ans qui vont à l'école,homme,suivi_1,Ensemble du projet,65.5,62.4,68.5,1305,80,non atteinte,6.8
+ecole,Enfants de 6 à 16 ans qui vont à l'école,homme,suivi_1,Bagoué,71.2,60.0,80.2,111,80,non concluant,6.7
+ecole,Enfants de 6 à 16 ans qui vont à l'école,homme,suivi_1,Tchologo,84.1,76.4,89.6,132,80,non concluant,-0.4
+ecole,Enfants de 6 à 16 ans qui vont à l'école,homme,suivi_1,Poro,71.3,63.3,78.2,143,80,non atteinte,12.7
+ecole,Enfants de 6 à 16 ans qui vont à l'école,homme,suivi_1,Kabadougou,79.5,71.1,85.9,146,80,non concluant,9.5
+ecole,Enfants de 6 à 16 ans qui vont à l'école,homme,suivi_1,Hambol,64.6,55.8,72.5,127,80,non atteinte,6.2
+ecole,Enfants de 6 à 16 ans qui vont à l'école,homme,suivi_1,Bounkani,64.8,48.3,78.3,122,80,non atteinte,12.7
+ecole,Enfants de 6 à 16 ans qui vont à l'école,homme,suivi_1,Gontougo,64.3,53.0,74.3,115,80,non atteinte,10.1
+ecole,Enfants de 6 à 16 ans qui vont à l'école,homme,suivi_1,Tonkpi,43.5,33.9,53.6,138,80,non atteinte,0.7
+ecole,Enfants de 6 à 16 ans qui vont à l'école,homme,suivi_1,Cavally,70.8,61.6,78.5,113,80,non atteinte,1.4
+ecole,Enfants de 6 à 16 ans qui vont à l'école,homme,suivi_1,Guémon,63.3,54.0,71.7,158,80,non atteinte,10.9
+ecole,Enfants de 6 à 16 ans qui vont à l'école,homme,suivi_2,Ensemble du projet,70.2,67.1,73.1,1355,80,non atteinte,11.5
+ecole,Enfants de 6 à 16 ans qui vont à l'école,homme,suivi_2,Bagoué,82.3,75.4,87.5,158,80,non concluant,17.8
+ecole,Enfants de 6 à 16 ans qui vont à l'école,homme,suivi_2,Tchologo,89.5,81.9,94.2,105,80,atteinte,5.0
+ecole,Enfants de 6 à 16 ans qui vont à l'école,homme,suivi_2,Poro,65.0,56.6,72.5,140,80,non atteinte,6.4
+ecole,Enfants de 6 à 16 ans qui vont à l'école,homme,suivi_2,Kabadougou,74.6,63.8,83.1,142,80,non concluant,4.7
+ecole,Enfants de 6 à 16 ans qui vont à l'école,homme,suivi_2,Hambol,72.1,62.8,79.9,140,80,non atteinte,13.7
+ecole,Enfants de 6 à 16 ans qui vont à l'école,homme,suivi_2,Bounkani,64.7,52.1,75.6,139,80,non atteinte,12.7
+ecole,Enfants de 6 à 16 ans qui vont à l'école,homme,suivi_2,Gontougo,64.1,52.0,74.7,131,80,non atteinte,9.9
+ecole,Enfants de 6 à 16 ans qui vont à l'école,homme,suivi_2,Tonkpi,51.6,42.8,60.3,126,80,non atteinte,8.8
+ecole,Enfants de 6 à 16 ans qui vont à l'école,homme,suivi_2,Cavally,77.9,67.7,85.6,145,80,non concluant,8.5
+ecole,Enfants de 6 à 16 ans qui vont à l'école,homme,suivi_2,Guémon,74.4,61.9,83.9,129,80,non concluant,22.1
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,tous,reference,Ensemble du projet,20.1,17.4,23.1,1040,15,non atteinte,
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,tous,reference,Bagoué,25.5,17.3,35.9,94,15,non atteinte,
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,tous,reference,Tchologo,19.4,12.8,28.3,103,15,non concluant,
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,tous,reference,Poro,22.5,13.4,35.3,111,15,non concluant,
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,tous,reference,Kabadougou,8.9,4.8,16.0,112,15,non concluant,
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,tous,reference,Hambol,20.8,13.8,30.2,96,15,non concluant,
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,tous,reference,Bounkani,24.8,17.5,33.8,109,15,non atteinte,
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,tous,reference,Gontougo,10.0,4.4,21.3,100,15,non concluant,
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,tous,reference,Tonkpi,18.2,11.7,27.2,99,15,non concluant,
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,tous,reference,Cavally,15.2,9.0,24.4,99,15,non concluant,
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,tous,reference,Guémon,29.1,21.4,38.1,117,15,non atteinte,
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,tous,suivi_1,Ensemble du projet,20.4,18.1,23.0,1045,15,non atteinte,0.3
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,tous,suivi_1,Bagoué,20.9,14.2,29.6,110,15,non concluant,-4.6
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,tous,suivi_1,Tchologo,20.9,14.2,29.6,110,15,non concluant,1.5
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,tous,suivi_1,Poro,22.7,15.1,32.8,88,15,non atteinte,0.2
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,tous,suivi_1,Kabadougou,17.6,11.4,26.1,108,15,non concluant,8.7
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,tous,suivi_1,Hambol,16.0,9.2,26.2,94,15,non concluant,-4.9
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,tous,suivi_1,Bounkani,17.2,10.9,26.0,99,15,non concluant,-7.6
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,tous,suivi_1,Gontougo,13.1,7.5,21.9,99,15,non concluant,3.1
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,tous,suivi_1,Tonkpi,20.7,14.1,29.4,111,15,non concluant,2.5
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,tous,suivi_1,Cavally,28.2,20.7,37.1,117,15,non atteinte,13.1
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,tous,suivi_1,Guémon,22.0,14.3,32.3,109,15,non concluant,-7.0
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,tous,suivi_2,Ensemble du projet,16.4,13.4,19.9,925,15,non concluant,-3.8
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,tous,suivi_2,Bagoué,8.1,3.9,16.2,86,15,non concluant,-17.4
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,tous,suivi_2,Tchologo,9.8,4.9,18.5,82,15,non concluant,-9.7
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,tous,suivi_2,Poro,18.3,11.6,27.6,93,15,non concluant,-4.2
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,tous,suivi_2,Kabadougou,10.3,4.4,22.1,97,15,non concluant,1.4
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,tous,suivi_2,Hambol,17.2,10.7,26.4,93,15,non concluant,-3.6
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,tous,suivi_2,Bounkani,18.3,11.0,28.8,104,15,non concluant,-6.5
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,tous,suivi_2,Gontougo,16.0,8.8,27.4,81,15,non concluant,6.0
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,tous,suivi_2,Tonkpi,19.1,7.7,40.1,89,15,non concluant,0.9
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,tous,suivi_2,Cavally,14.0,8.0,23.1,86,15,non concluant,-1.2
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,tous,suivi_2,Guémon,22.8,15.5,32.2,114,15,non atteinte,-6.3
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,femme,reference,Ensemble du projet,19.9,15.8,24.7,325,15,non atteinte,
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,femme,reference,Bagoué,25.0,11.6,46.0,24,15,non concluant,
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,femme,reference,Tchologo,20.0,10.2,35.4,40,15,non concluant,
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,femme,reference,Poro,21.2,9.7,40.2,33,15,non concluant,
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,femme,reference,Kabadougou,6.5,2.1,18.6,46,15,non concluant,
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,femme,reference,Hambol,25.0,13.8,40.9,40,15,non concluant,
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,femme,reference,Bounkani,27.3,14.1,46.1,33,15,non concluant,
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,femme,reference,Gontougo,14.3,4.5,36.8,21,15,non concluant,
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,femme,reference,Tonkpi,17.6,8.1,34.4,34,15,non concluant,
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,femme,reference,Cavally,18.5,7.5,39.1,27,15,non concluant,
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,femme,reference,Guémon,22.2,10.2,41.7,27,15,non concluant,
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,femme,suivi_1,Ensemble du projet,21.7,17.5,26.5,333,15,non atteinte,1.8
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,femme,suivi_1,Bagoué,25.6,14.7,40.8,43,15,non concluant,0.6
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,femme,suivi_1,Tchologo,11.8,4.4,27.7,34,15,non concluant,-8.2
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,femme,suivi_1,Poro,17.2,6.9,36.9,29,15,non concluant,-4.0
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,femme,suivi_1,Kabadougou,11.1,4.2,26.4,36,15,non concluant,4.6
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,femme,suivi_1,Hambol,20.7,9.2,40.2,29,15,non concluant,-4.3
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,femme,suivi_1,Bounkani,17.1,7.8,33.5,35,15,non concluant,-10.1
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,femme,suivi_1,Gontougo,25.0,13.4,41.7,36,15,non concluant,10.7
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,femme,suivi_1,Tonkpi,26.7,13.8,45.2,30,15,non concluant,9.0
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,femme,suivi_1,Cavally,18.7,8.6,36.2,32,15,non concluant,0.2
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,femme,suivi_1,Guémon,31.0,16.9,50.0,29,15,non atteinte,8.8
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,femme,suivi_2,Ensemble du projet,19.6,14.2,26.4,266,15,non concluant,-0.3
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,femme,suivi_2,Bagoué,4.5,0.6,28.0,22,15,non concluant,-20.5
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,femme,suivi_2,Tchologo,4.2,0.6,24.9,24,15,non concluant,-15.8
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,femme,suivi_2,Poro,25.8,13.3,44.0,31,15,non concluant,4.6
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,femme,suivi_2,Kabadougou,5.0,0.5,33.9,20,15,non concluant,-1.5
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,femme,suivi_2,Hambol,15.4,7.0,30.5,39,15,non concluant,-9.6
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,femme,suivi_2,Bounkani,14.3,3.2,45.6,28,15,non concluant,-13.0
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,femme,suivi_2,Gontougo,21.7,9.2,43.1,23,15,non concluant,7.5
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,femme,suivi_2,Tonkpi,36.0,12.1,69.7,25,15,non concluant,18.4
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,femme,suivi_2,Cavally,,,,,15,effectif insuffisant,
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,femme,suivi_2,Guémon,22.9,11.8,39.7,35,15,non concluant,0.6
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,homme,reference,Ensemble du projet,20.3,17.2,23.8,715,15,non atteinte,
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,homme,reference,Bagoué,25.7,16.7,37.3,70,15,non atteinte,
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,homme,reference,Tchologo,19.0,11.1,30.8,63,15,non concluant,
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,homme,reference,Poro,23.1,13.8,36.0,78,15,non concluant,
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,homme,reference,Kabadougou,10.6,5.1,20.8,66,15,non concluant,
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,homme,reference,Hambol,17.9,9.8,30.3,56,15,non concluant,
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,homme,reference,Bounkani,23.7,15.4,34.7,76,15,non atteinte,
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,homme,reference,Gontougo,8.9,3.3,21.6,79,15,non concluant,
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,homme,reference,Tonkpi,18.5,10.1,31.2,65,15,non concluant,
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,homme,reference,Cavally,13.9,7.6,24.1,72,15,non concluant,
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,homme,reference,Guémon,31.1,22.3,41.5,90,15,non atteinte,
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,homme,suivi_1,Ensemble du projet,19.9,17.1,23.0,712,15,non atteinte,-0.4
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,homme,suivi_1,Bagoué,17.9,10.4,29.1,67,15,non concluant,-7.8
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,homme,suivi_1,Tchologo,25.0,16.5,36.1,76,15,non atteinte,6.0
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,homme,suivi_1,Poro,25.4,15.8,38.2,59,15,non atteinte,2.3
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,homme,suivi_1,Kabadougou,20.8,12.6,32.4,72,15,non concluant,10.2
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,homme,suivi_1,Hambol,13.8,7.3,24.7,65,15,non concluant,-4.0
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,homme,suivi_1,Bounkani,17.2,9.5,29.0,64,15,non concluant,-6.5
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,homme,suivi_1,Gontougo,6.3,2.2,17.0,63,15,non concluant,-2.5
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,homme,suivi_1,Tonkpi,18.5,11.4,28.6,81,15,non concluant,0.1
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,homme,suivi_1,Cavally,31.8,22.7,42.5,85,15,non atteinte,17.9
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,homme,suivi_1,Guémon,18.8,11.0,30.2,80,15,non concluant,-12.4
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,homme,suivi_2,Ensemble du projet,15.0,12.0,18.7,659,15,non concluant,-5.2
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,homme,suivi_2,Bagoué,9.4,4.0,20.4,64,15,non concluant,-16.3
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,homme,suivi_2,Tchologo,12.1,5.8,23.4,58,15,non concluant,-7.0
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,homme,suivi_2,Poro,14.5,7.7,25.8,62,15,non concluant,-8.6
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,homme,suivi_2,Kabadougou,11.7,5.9,22.0,77,15,non concluant,1.1
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,homme,suivi_2,Hambol,18.5,10.2,31.3,54,15,non concluant,0.7
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,homme,suivi_2,Bounkani,19.7,11.9,30.8,76,15,non concluant,-3.9
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,homme,suivi_2,Gontougo,13.8,7.0,25.5,58,15,non concluant,4.9
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,homme,suivi_2,Tonkpi,12.5,3.7,34.8,64,15,non concluant,-6.0
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,homme,suivi_2,Cavally,13.4,7.0,24.4,67,15,non concluant,-0.5
+diarrhee,Enfants de moins de 5 ans ayant eu la diarrhée dans les deux semaines,homme,suivi_2,Guémon,22.8,14.8,33.5,79,15,non concluant,-8.3
