@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tableau de bord</title>
+<style>
+:root{color-scheme:light;--fond:#f4f5f3;--carte:#fff;--encre:#1b1f1d;--encre2:#5c6461;--trait:#dfe3e0;--serie:#257de0;--serie2:#f47230;--vide:#e9ebe8;--bon:#006c10;--mauvais:#b02a2b;--moyen:#7a5200}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--encre);font:16px/1.45 system-ui,"Segoe UI",Roboto,sans-serif}
+main,header{max-width:1240px;margin:0 auto;padding:0 20px}
+header{padding-top:22px}
+h1{font-size:26px;line-height:1.2;margin:0 0 4px;text-wrap:balance}
+h2{font-size:17px;margin:0}
+.sous{color:var(--encre2);margin:0}
+.avis{background:#fff4d6;border:1px solid #ecd28a;border-radius:8px;padding:8px 14px;margin:0 0 16px;font-weight:600}
+.filtres{display:flex;flex-wrap:wrap;gap:12px 20px;margin:18px 0}
+.filtres label{font-size:14px;color:var(--encre2);display:grid;gap:4px}
+select{font:inherit;padding:8px 10px;border:1px solid #b9c0bc;border-radius:8px;background:#fff;color:var(--encre)}
+:focus-visible{outline:3px solid #84b9f3;outline-offset:2px}
+.tuiles{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.tuile{all:unset;box-sizing:border-box;cursor:pointer;background:var(--carte);border:1px solid var(--trait);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:2px}
+.tuile:focus-visible{outline:3px solid #84b9f3}
+.tuile[aria-pressed=true]{border-color:var(--serie);box-shadow:0 0 0 1px var(--serie)}
+.tuile .nom{font-size:14px;color:var(--encre2);min-height:2.7em}
+.tuile .val{font-size:30px;font-weight:650;line-height:1.1}
+.petit{font-size:14px;color:var(--encre2)}
+.statut{font-size:14px;font-weight:600;white-space:nowrap}
+.atteinte{color:var(--bon)}.non-atteinte{color:var(--mauvais)}.non-concluant{color:var(--moyen)}
+.grille{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:16px;margin:16px 0}
+.bloc{background:var(--carte);border:1px solid var(--trait);border-radius:10px;padding:18px;min-width:0}
+.bloc>.petit{margin:2px 0 12px}
+svg{display:block;width:100%;height:auto}
+#carte path{stroke:#fff;stroke-width:1}
+#carte path.projet{cursor:pointer}
+#carte path.choisie{stroke:var(--encre);stroke-width:2.5}
+.legende{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;color:var(--encre2);margin-top:12px}
+.legende i{display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:6px;vertical-align:-2px}
+.defile{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px;font-variant-numeric:tabular-nums}
+th{font-size:14px;text-align:left;color:var(--encre2);font-weight:600;border-bottom:1px solid #b9c0bc;padding:6px 8px;vertical-align:bottom}
+td{border-bottom:1px solid var(--trait);padding:7px 8px}
+th.n,td.n{text-align:right}td.n{white-space:nowrap}
+tr.region{cursor:pointer}tr.region:hover,tr.choisie{background:#eef5fd}
+td button{all:unset;cursor:pointer}td button:focus-visible{outline:3px solid #84b9f3}
+#bulle{position:fixed;pointer-events:none;background:#1b1f1d;color:#fff;border-radius:8px;padding:8px 12px;font-size:14px;max-width:260px;opacity:0;z-index:9}
+#bulle b{display:block}
+.bilan{display:flex;flex-wrap:wrap;gap:10px 34px;margin:0 0 14px;padding:0}
+.bilan div{display:flex;flex-direction:column-reverse}
+.bilan dt{font-size:14px;color:var(--encre2)}.bilan dd{margin:0;font-size:22px;font-weight:650}
+.alerte{color:var(--mauvais);font-weight:650}
+footer{max-width:1240px;margin:0 auto;padding:6px 20px 40px;color:var(--encre2);font-size:14px}
+@media(max-width:1000px){.tuiles{grid-template-columns:repeat(3,1fr)}.grille{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.tuiles{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.filtres label,select{width:100%}}
+@media print{body{background:#fff}.filtres{display:none}.bloc,.tuile{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header>
+<p class="avis" id="avis" hidden></p>
+<h1 id="titre"></h1>
+<p class="sous" id="sous"></p>
+<div class="filtres">
+<label>Vague d'enquête<select id="vague"></select></label>
+<label>Chef de ménage<select id="groupe"></select></label>
+</div>
+</header>
+<main>
+<div class="tuiles" id="tuiles"></div>
+<div class="grille">
+<section class="bloc"><h2 id="t-carte"></h2><p class="petit">Cliquez sur une région pour suivre son évolution.</p><svg id="carte" role="group" aria-labelledby="t-carte"></svg><div class="legende" id="legende"></div></section>
+<section class="bloc"><h2 id="t-evolution"></h2><p class="petit" id="s-evolution"></p><svg id="evolution" role="img" aria-labelledby="t-evolution s-evolution"></svg><div class="legende" id="l-evolution"></div></section>
+</div>
+<section class="bloc"><h2 id="t-tableau"></h2><p class="petit" id="s-tableau"></p><div class="defile"><table><thead><tr><th>Région</th><th class="n">Valeur</th><th class="n">Intervalle à 95 %</th><th class="n">Effectif</th><th class="n">Depuis la référence</th><th>Cible</th></tr></thead><tbody id="tableau"></tbody></table></div></section>
+<section class="bloc" style="margin-top:16px"><h2>Qualité des données, toutes vagues</h2><p class="petit" id="s-qualite"></p><dl class="bilan" id="bilan"></dl><div class="defile"><table><thead><tr><th>Enquêteur</th><th class="n">Fiches</th><th class="n">Écartées</th><th class="n">Dont trop courtes</th><th class="n">Durée médiane</th><th class="n">Sans GPS</th><th class="n">Hors région</th></tr></thead><tbody id="equipe"></tbody></table></div></section>
+</main>
+<footer>
+<p>Résultats pondérés par le nombre de ménages ciblés dans chaque région. Les intervalles tiennent compte des villages enquêtés. « Non concluant » veut dire que la cible se trouve dans l'intervalle : l'échantillon ne permet pas de trancher. Cette page contient uniquement des résultats regroupés, sans nom, sans fiche individuelle et sans position GPS.</p>
+<p>Contours des régions : geoBoundaries, licence CC BY 4.0.</p>
+</footer>
+<div id="bulle" role="status"></div>
+<script>
+const D=/*DONNEES*/null;
+const $=i=>document.getElementById(i),NS="http://www.w3.org/2000/svg";
+const BLEUS=["#cce3fd","#84b9f3","#338ced","#1b64be","#0e3d7e"];
+const vagues=Object.keys(D.vagues),etat={ind:D.indicateurs[0].indicateur,vague:vagues.at(-1),groupe:"tous",region:null};
+const f=(x,s)=>(s&&x>0?"+":"")+x.toFixed(1).replace("-","\u2212").replace(".",",");
+const el=(t,o={},txt)=>{const e=document.createElement(t);for(const k in o)k=="class"?e.className=o[k]:e.setAttribute(k,o[k]);if(txt!=null)e.textContent=txt;return e};
+const sv=(t,o,txt)=>{const e=document.createElementNS(NS,t);for(const k in o)e.setAttribute(k,o[k]);if(txt!=null)e.textContent=txt;return e};
+const def=c=>D.indicateurs.find(i=>i.indicateur==c);
+const res=(lieu,v=etat.vague,i=etat.ind)=>D.resultats[i][etat.groupe][v][lieu];
+const SIGNE={"atteinte":"✓ Cible atteinte","non atteinte":"✕ Cible non atteinte","non concluant":"≈ Non concluant"};
+const statut=e=>el("span",{class:"statut "+e.statut.replace(" ","-")},SIGNE[e.statut]);
+function bulle(ev,titre,lignes){const b=$("bulle");b.replaceChildren(el("b",{},titre),...lignes.map(l=>el("div",{},l)));b.style.opacity=1;
+ const r=b.getBoundingClientRect();let x=ev.clientX+14,y=ev.clientY+14;if(x+r.width>innerWidth-8)x=ev.clientX-r.width-14;if(y+r.height>innerHeight-8)y=ev.clientY-r.height-14;b.style.left=Math.max(8,x)+"px";b.style.top=y+"px"}
+const cache=()=>$("bulle").style.opacity=0;
+// Les classes de couleur sont les mêmes pour toutes les vagues : on peut comparer les cartes entre elles.
+function classes(){const v=[];for(const w of vagues)for(const l in D.projet){const e=res(l,w);if(e)v.push(e.valeur)}
+ const a=Math.min(...v),b=Math.max(...v),pas=[1,2,3,4,5,6,8,10,12,15,20].find(p=>Math.floor(a/p)*p+5*p>=b)||20,d=Math.floor(a/pas)*pas;
+ return[0,1,2,3,4].map(i=>[d+i*pas,Math.min(100,d+(i+1)*pas)]).filter(c=>c[0]<100)}
+const couleur=(x,c)=>BLEUS[Math.max(0,Math.min(c.length-1,Math.floor((x-c[0][0])/(c[0][1]-c[0][0]))))];
+function choisir(r){etat.region=etat.region==r?null:r;tout()}
+function details(e){return e?[f(e.valeur)+" % (intervalle : "+f(e.bas)+" à "+f(e.haut)+")","Effectif : "+e.n,SIGNE[e.statut]]:["Moins de "+D.minimum+" réponses : résultat non affiché"]}
+function tuiles(){$("tuiles").replaceChildren(...D.indicateurs.map(i=>{const e=res("projet",etat.vague,i.indicateur),b=el("button",{class:"tuile",type:"button","aria-pressed":i.indicateur==etat.ind,title:i.libelle});
+ b.append(el("span",{class:"nom"},i.court));
+ if(e){b.append(el("span",{class:"val"},f(e.valeur)+" %"),el("span",{class:"petit"},"Cible : "+(i.sens=="baisse"?"au plus ":"")+i.cible+" %"),statut(e),el("span",{class:"petit"},e.evolution?f(e.evolution.ecart,1)+" points depuis la référence":"Point de départ"))}
+ else b.append(el("span",{class:"petit"},"Effectif insuffisant"));
+ b.onclick=()=>{etat.ind=i.indicateur;tout()};return b}))}
+function carte(){const s=$("carte"),c=classes();s.setAttribute("viewBox",`0 0 ${D.carte.largeur} ${D.carte.hauteur}`);
+ const chemins=D.carte.regions.map(r=>{const dans=r.code in D.projet,e=dans&&res(r.code),p=sv("path",{d:r.trace,"data-code":r.code,fill:e?couleur(e.valeur,c):dans?"#b9c0bc":"var(--vide)"});
+  if(dans){p.classList.add("projet");p.setAttribute("tabindex",0);p.setAttribute("role","button");p.setAttribute("aria-label",r.nom+" : "+details(e)[0]);
+   p.onclick=()=>choisir(r.code);p.onkeydown=k=>{if(k.key=="Enter"||k.key==" "){k.preventDefault();choisir(r.code);document.querySelector(`#carte [data-code="${r.code}"]`).focus()}}}
+  p.onmousemove=ev=>bulle(ev,r.nom,dans?details(e):["Hors de la zone du projet"]);p.onmouseleave=cache;if(etat.region==r.code)p.classList.add("choisie");return p});
+ chemins.sort((a,b)=>a.classList.contains("choisie")-b.classList.contains("choisie"));s.replaceChildren(...chemins);
+ const manque=Object.keys(D.projet).some(l=>!res(l)),L=c.map((x,i)=>[BLEUS[i],x[0]+" à "+x[1]+" %"]);if(manque)L.push(["#b9c0bc","Effectif insuffisant"]);L.push(["var(--vide)","Hors projet"]);
+ $("legende").replaceChildren(...L.map(([k,t])=>{const d=el("span"),i=el("i");i.style.background=k;d.append(i,t);return d}));
+ $("t-carte").textContent=def(etat.ind).court+" par région"}
+function evolution(){const s=$("evolution"),i=def(etat.ind),W=Math.max(300,s.parentNode.clientWidth-36),H=W<460?320:520,g=46,d=16,h=20,b=48;s.setAttribute("viewBox",`0 0 ${W} ${H}`);
+ const series=[["projet","Ensemble du projet","var(--serie)"]];if(etat.region)series.push([etat.region,D.projet[etat.region],"var(--serie2)"]);
+ const pts=series.map(([l,n,c])=>[n,c,vagues.map(v=>res(l,v))]),tous=pts.flatMap(p=>p[2]).filter(Boolean);
+ const mini=Math.min(i.cible,...tous.map(e=>e.bas)),maxi=Math.max(i.cible,...tous.map(e=>e.haut))+2,pas=maxi-mini>45?20:10;
+ const bas=Math.max(0,Math.floor(mini/pas)*pas),haut=Math.min(100,Math.ceil(maxi/pas)*pas);
+ const y=v=>h+(haut-v)/(haut-bas)*(H-h-b),x=k=>g+(W-g-d)*(k+.5)/vagues.length,o=[];
+ for(let v=bas;v<=haut;v+=pas)o.push(sv("line",{x1:g,x2:W-d,y1:y(v),y2:y(v),stroke:"#dfe3e0"}),sv("text",{x:g-8,y:y(v)+5,"text-anchor":"end","font-size":14,fill:"#5c6461"},v+" %"));
+ vagues.forEach((v,k)=>D.vagues[v].split(", ").forEach((m,j)=>o.push(sv("text",{x:x(k),y:H-26+18*j,"text-anchor":"middle","font-size":W<460?12.5:14,fill:"#5c6461"},m))));
+ o.push(sv("line",{x1:g,x2:W-d,y1:y(i.cible),y2:y(i.cible),stroke:"#5c6461","stroke-width":1.5,"stroke-dasharray":"6 4"}));
+ pts.forEach(([n,c,es],j)=>{const dx=pts.length>1?(j?9:-9):0;let t="",suite=0;es.forEach((e,k)=>{if(e){t+=(suite?"L":"M")+(x(k)+dx)+" "+y(e.valeur);suite=1}else suite=0});
+  o.push(sv("path",{d:t,fill:"none",stroke:c,"stroke-width":2,"stroke-linejoin":"round"}));
+  es.forEach((e,k)=>{if(!e)return;o.push(sv("line",{x1:x(k)+dx,x2:x(k)+dx,y1:y(e.bas),y2:y(e.haut),stroke:c,"stroke-width":2,opacity:.55}),sv("circle",{cx:x(k)+dx,cy:y(e.valeur),r:5.5,fill:c,stroke:"#fff","stroke-width":2}));
+   if(k==vagues.indexOf(etat.vague)&&pts.length==1)o.push(sv("text",{x:x(k)+dx+11,y:y(e.valeur)+5,"font-size":15,"font-weight":650,fill:"#1b1f1d"},f(e.valeur)+" %"));
+   const z=sv("rect",{x:x(k)+dx-(dx?9:22),y:h,width:dx?18:44,height:H-h-b,fill:"transparent"});z.onmousemove=ev=>bulle(ev,n+", "+D.vagues[vagues[k]],details(e));z.onmouseleave=cache;o.push(z)})});
+ o.push(sv("text",{x:g+4,y:y(i.cible)+(i.sens=="baisse"?18:-7),"font-size":14,fill:"#1b1f1d",stroke:"#fff","stroke-width":4,"paint-order":"stroke"},"Cible : "+i.cible+" %"));
+ s.replaceChildren(...o);$("t-evolution").textContent="Évolution : "+i.court;$("s-evolution").textContent=i.libelle+". Les traits verticaux montrent l'intervalle à 95 %.";
+ $("l-evolution").replaceChildren(...(pts.length>1?pts.map(([n,c])=>{const a=el("span"),k=el("i");k.style.background=c;a.append(k,n);return a}):[]))}
+function ligne(l,n){const e=res(l),t=el("tr",{class:l=="projet"?"":"region"+(etat.region==l?" choisie":"")}),nom=el("td");
+ if(l=="projet")nom.append(el("b",{},n));else{const b=el("button",{type:"button","aria-pressed":etat.region==l},n);nom.append(b);t.onclick=()=>choisir(l)}
+ t.append(nom);if(!e){t.append(el("td",{colspan:5,class:"petit"},"Moins de "+D.minimum+" réponses : résultat non affiché"));return t}
+ const v=e.evolution;t.append(el("td",{class:"n"},f(e.valeur)+" %"),el("td",{class:"n"},f(e.bas)+" à "+f(e.haut)),el("td",{class:"n"},e.n),el("td",{class:"n"},v?f(v.ecart,1)+(v.bas<=0&&v.haut>=0?" (incertain)":""):"–"));
+ const c=el("td");c.append(statut(e));t.append(c);return t}
+function tableau(){const i=def(etat.ind),k=i.sens=="baisse"?1:-1,L=Object.entries(D.projet).sort((a,b)=>{const x=res(a[0]),y=res(b[0]);return x&&y?k*(x.valeur-y.valeur):!x-!y});
+ $("tableau").replaceChildren(ligne("projet","Ensemble du projet"),...L.map(([l,n])=>ligne(l,n)));$("t-tableau").textContent=i.court+" : résultats détaillés";
+ $("s-tableau").textContent=i.libelle+". "+D.vagues[etat.vague]+", "+D.groupes[etat.groupe].toLowerCase()+". « Incertain » : le changement peut venir du hasard de l'échantillon."}
+function qualite(){const q=D.qualite,e=q.ecartees,a=q.a_verifier;$("s-qualite").textContent="Les fiches écartées ne comptent dans aucun résultat. Les fiches à vérifier sont conservées.";
+ const L=[["Fiches reçues",q.recues],["Fiches retenues",q.retenues],["Doublons écartés",e.doublon],["Refus écartés",e.sans_consentement],["Moins de "+D.duree_minimale+" minutes, écartées",e.trop_court],["Sans GPS, à vérifier",a.sans_gps],["Position hors de la région déclarée, à vérifier",a.hors_region]];
+ $("bilan").replaceChildren(...L.map(([t,v])=>{const d=el("div");d.append(el("dt",{},t),el("dd",{},v.toLocaleString("fr-FR")));return d}));
+ $("equipe").replaceChildren(...q.equipe.map(p=>{const t=el("tr"),fort=p.trop_court>=5&&p.trop_court/p.fiches>.03;t.append(el("td",{},p.enqueteur),el("td",{class:"n"},p.fiches),el("td",{class:"n"},p.ecartees));
+  const c=el("td",{class:"n"});c.append(fort?el("span",{class:"alerte"},"⚠ "+p.trop_court):p.trop_court);t.append(c,el("td",{class:"n"},Math.round(p.duree)+" min"),el("td",{class:"n"},p.sans_gps),el("td",{class:"n"},p.hors_region));return t}))}
+function tout(){cache();tuiles();carte();evolution();tableau()}
+document.title=D.titre;$("titre").textContent=D.titre;$("sous").textContent=Object.keys(D.projet).length+" régions, "+D.villages+" villages, "+D.qualite.retenues.toLocaleString("fr-FR")+" entretiens retenus";
+if(D.avertissement){$("avis").hidden=false;$("avis").textContent=D.avertissement}
+for(const[i,o]of[["vague",D.vagues],["groupe",D.groupes]]){$(i).append(...Object.entries(o).map(([k,t])=>el("option",{value:k},t)));$(i).value=etat[i];$(i).onchange=e=>{etat[i]=e.target.value;tout()}}
+qualite();tout();addEventListener("resize",evolution);
+</script>
+</body>
+</html>
